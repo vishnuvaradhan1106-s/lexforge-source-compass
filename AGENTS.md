@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All data persists in browser localStorage via src/lib/store.ts (useSyncExternalStore); the user asked for no backend.
+- Analysis is deterministic and rule-based in src/lib/engine.ts; every legal claim must quote user-provided text with its section, never generated citations.
+- Shared nav/layout lives in src/components/app-shell.tsx, rendered by __root.tsx.
